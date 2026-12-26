@@ -1,0 +1,41 @@
+# ---- UBAH BAGIAN INI UNTUK SETIAP MATA KULIAH ----
+site_name: Fisika Matematika 1
+site_description: Catatan kuliah Fisika Matematika 1 oleh Iqbal Robiyana
+
+# Menu di sisi kiri. Setiap halaman baru didaftarkan di sini. Pakai spasi, bukan Tab.
+nav:
+  - 'Beranda': 'index.md'
+  - 'Matriks':
+    - 'Invers Matriks': 'matriks/invers-matriks.md'
+  - 'Lainnya':
+    - 'Semua Mata Kuliah': 'https://iqrophys.github.io/'
+
+# ---- BAGIAN DI BAWAH INI TIDAK PERLU DIUBAH ----
+site_author: Iqbal Robiyana
+copyright: © 2026 Iqbal Robiyana
+site_url: !ENV [SITE_URL, '']      # terisi otomatis saat terbit
+repo_url: !ENV [REPO_URL, '']      # terisi otomatis saat terbit
+repo_name: GitHub
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+  locale: id
+  collapse_navigation: false
+
+# Tampilan bersama, disimpan di repository iqrophys.github.io
+extra_css:
+  - https://iqrophys.github.io/aset/gaya.css
+extra_javascript:
+  - https://iqrophys.github.io/aset/rumus.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+markdown_extensions:
+  - admonition             # kotak catatan
+  - footnotes              # catatan kaki
+  - attr_list
+  - pymdownx.details       # kotak yang bisa dibuka-tutup
+  - pymdownx.arithmatex:   # rumus LaTeX
+      generic: true
+  - toc:
+      permalink: false
