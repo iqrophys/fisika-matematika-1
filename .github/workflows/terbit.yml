@@ -1,0 +1,41 @@
+name: Terbitkan catatan
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  terbit:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      REPO_URL: https://github.com/${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - name: Bangun situs
+        run: |
+          pemilik="${GITHUB_REPOSITORY_OWNER,,}"
+          nama="${GITHUB_REPOSITORY#*/}"
+          if [ "${nama,,}" = "$pemilik.github.io" ]; then
+            export SITE_URL="https://$pemilik.github.io/"
+          else
+            export SITE_URL="https://$pemilik.github.io/$nama/"
+          fi
+          mkdocs build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
