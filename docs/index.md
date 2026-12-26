@@ -1,11 +1,29 @@
 # Fisika Matematika 1
 
-Catatan kuliah Fisika Matematika 1 oleh Iqbal Robiyana, Jurusan Fisika, UIN Sunan Gunung Djati Bandung.
+Catatan kuliah Fisika Matematika 1 oleh Iqbal Robiyana, Jurusan Fisika, Fakultas Sains dan Teknologi, UIN Sunan Gunung Djati Bandung.
 
-## Daftar isi
+Paruh pertama membahas aljabar linear, dan paruh kedua membahas fungsi kompleks. Catatan ditambahkan mengikuti perkuliahan.
 
-1. Matriks
-    1. [Invers Matriks](matriks/invers-matriks.md)
+## Rancangan pertemuan
+
+| Pertemuan | Topik |
+|:---:|---|
+| 1 | [Sistem Persamaan Linear dan Representasi Matriks](aljabar-linear/spl-dan-representasi-matriks.md) |
+| 2 | Matriks dan Operasi padanya |
+| 3 | Eliminasi Gauss |
+| 4 | Invers Matriks |
+| 5 | Determinan dan Terapannya |
+| 6 | Nilai Eigen dan Vektor Eigen |
+| 7 | Diagonalisasi Matriks |
+| 8 | **UTS** |
+| 9 | Bilangan Kompleks |
+| 10 | Eksponensial Kompleks |
+| 11 | Fungsi Kompleks |
+| 12 | Fungsi Kompleks (lanjutan) |
+| 13 | Integral Fungsi Kompleks |
+| 14 | Deret Kompleks dan Teorema Residu |
+| 15 | Presentasi *Mini Project* |
+| 16 | **UAS** |
 
 ## Tentang catatan ini
 

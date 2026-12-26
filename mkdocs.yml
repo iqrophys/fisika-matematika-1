@@ -5,8 +5,11 @@ site_description: Catatan kuliah Fisika Matematika 1 oleh Iqbal Robiyana
 # Menu di sisi kiri. Setiap halaman baru didaftarkan di sini. Pakai spasi, bukan Tab.
 nav:
   - 'Beranda': 'index.md'
-  - 'Matriks':
-    - 'Invers Matriks': 'matriks/invers-matriks.md'
+  - 'Aljabar Linear':
+    - '1. SPL dan Representasi Matriks': 'aljabar-linear/spl-dan-representasi-matriks.md'
+  # Bagian berikutnya, setelah halamannya ada:
+  # - 'Fungsi Kompleks':
+  #   - '9. Bilangan Kompleks': 'fungsi-kompleks/bilangan-kompleks.md'
   - 'Lainnya':
     - 'Semua Mata Kuliah': 'https://iqrophys.github.io/'
 
